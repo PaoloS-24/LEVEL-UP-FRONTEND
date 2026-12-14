@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+
+cobertura/
+
+# Backend (Maven) e IntelliJ
+backend-entrega/target/
+.idea/
+*.iml
+.env
+.env.local
